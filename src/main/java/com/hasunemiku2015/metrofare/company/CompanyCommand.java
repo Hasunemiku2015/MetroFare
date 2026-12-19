@@ -519,6 +519,8 @@ public class CompanyCommand implements CommandExecutor, TabCompleter {
             case DIJKSTRA: {
                 DijkstraCompany corp = (DijkstraCompany) company;
                 player.sendMessage(MetroConfiguration.INSTANCE.getBase() + "Data Table Name: " + corp.getDataTable().getName());
+                player.sendMessage(MetroConfiguration.INSTANCE.getBase() + "Base Fare: " + MetroConfiguration.INSTANCE.getCurrencyUnit() + corp.getDataTable().getBaseFare());
+                player.sendMessage(MetroConfiguration.INSTANCE.getBase() + "Same Station Fare: " + MetroConfiguration.INSTANCE.getCurrencyUnit() + corp.getDataTable().getSameStationFare());
                 return;
             }
 
